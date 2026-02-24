@@ -1,0 +1,13 @@
+{
+  "name": "swc-symlink-canonicalize-bug",
+  "private": true,
+  "scripts": {
+    "setup": "bash setup.sh",
+    "build": "rspack build",
+    "build:baseurl": "rspack build --config rspack-with-baseurl.config.js"
+  },
+  "devDependencies": {
+    "@rspack/cli": "1.6.7",
+    "@rspack/core": "1.6.7"
+  }
+}
